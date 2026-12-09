@@ -178,7 +178,7 @@ float stableDistanceCM() {
 
 float lookAt(int angle) {
   scanServo.write(angle);
-  delay(300);  // Servo-কে ঘোরার সময় দাও
+  delay(300);
   return stableDistanceCM();
 }
 
@@ -232,7 +232,7 @@ bool pivotTurnRightSmart(float targetAngle, unsigned long backupTime) {
 
       turnedAngle += fabsf(gz) * dt;
 
-      if (millis() - startTime > 3500) {
+      if (millis() - startTime >= backupTime) {
         stopCar();
         return false;
       }
@@ -276,7 +276,7 @@ bool pivotTurnLeftSmart(float targetAngle, unsigned long backupTime) {
 
       turnedAngle += fabsf(gz) * dt;
 
-      if (millis() - startTime > 4000) {
+      if (millis() - startTime >= backupTime) {
         stopCar();
         return false;
       }
