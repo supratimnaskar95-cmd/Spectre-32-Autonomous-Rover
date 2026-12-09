@@ -1,0 +1,14 @@
+# Python / Webots
+venv/
+__pycache__/
+*.pyc
+
+# Arduino / ESP32 build
+build/
+*.hex
+*.elf
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
