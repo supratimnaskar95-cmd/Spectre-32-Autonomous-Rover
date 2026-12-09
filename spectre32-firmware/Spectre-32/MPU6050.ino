@@ -77,6 +77,7 @@ float getGyroZ() {
 
   void initMPU6050() {
   Wire.begin(21, 22);
+  Wire.setTimeOut(20);
   Wire.beginTransmission(MPU_ADDR);
   Wire.write(0x6B);
   Wire.write(0);
