@@ -27,7 +27,7 @@ The rover operates across multiple modes selectable from a local Wi-Fi dashboard
 
 ## Project Files
 
-### Firmware (`spectre32-firmware/Spectre-32 (code)/`)
+### Firmware (`spectre32-firmware/Spectre-32/`)
 The Arduino firmware is split into modular `.ino` tabs so each subsystem can be tuned and debugged independently:
 
 - `Spectre-32.ino` — Main loop, pin definitions, motor drive functions, mode switching, and emergency stop logic.
@@ -46,7 +46,7 @@ Before deploying to the physical rover, the navigation policy was trained and te
 
 ## Running the Firmware
 
-1. Open `spectre32-firmware/Spectre-32 (code)/Spectre-32.ino` in the Arduino IDE (all 5 `.ino` tabs will load together).
+1. Open `spectre32-firmware/Spectre-32/Spectre-32.ino` in the Arduino IDE (all 5 `.ino` tabs will load together).
 2. Install the `TinyGPSPlus` library and select your ESP32 board and COM port.
 3. Upload the code, connect to the ESP32 Wi-Fi network, and open `http://192.168.4.1` in any browser to access the control dashboard.
 
