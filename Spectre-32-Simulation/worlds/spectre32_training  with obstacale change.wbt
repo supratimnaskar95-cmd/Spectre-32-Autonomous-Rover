@@ -1,0 +1,1805 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.3458981453081999 0.34116066578806603 0.8740502692588059 1.6638592150910192
+  position 2.951639688740519 -50.0588486964469 39.93965230110974
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 20 20
+}
+DEF CUBE_4 Solid {
+  translation -4.08 1.14 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.7 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_4(2)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_4 Solid {
+  translation -3.72 -1 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.7 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_4(3)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_4 Solid {
+  translation -2.33 -4.32 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.7 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_4(4)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_4 Solid {
+  translation -1.08 -5.89 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.7 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_4(5)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_4 Solid {
+  translation -1.47 -2.82 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.7 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_4(6)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -6.85 -7.56 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(13)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -8.53 -5.58 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(14)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -6.59 -5.65 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(15)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF OBSTACLE_WALL_1 Solid {
+  translation 7.22 7.23 0.4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.4 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 2.5 0.2 0.8
+      }
+    }
+  ]
+  name "obstacle_wall_1(1)"
+  boundingObject Box {
+    size 2.5 0.2 0.8
+  }
+}
+DEF OBSTACLE_WALL_1 Solid {
+  translation 4.24 8.17 0.4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.4 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 2.5 0.2 0.8
+      }
+    }
+  ]
+  name "obstacle_wall_1(2)"
+  boundingObject Box {
+    size 2.5 0.2 0.8
+  }
+}
+DEF CUBE_4 Solid {
+  translation -3.93 -2.64 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.7 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_4(1)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -1.27 6.7 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(9)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -7.66 4.89 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(10)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -5.91 7.71 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(11)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -7.39 6.89 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(12)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -3.97 7.15 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(8)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -8.22 -3.79 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(7)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -5.82 2.6 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(6)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -6.45 -0.43 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(5)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -7.66 2.77 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(4)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -6.59 -3.9 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(2)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -7.76 -1.54 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(1)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF ARENA_WALL_NORTH Solid {
+  translation 0 9.03 0.15
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.25 0.3
+        roughness 1
+      }
+      geometry Box {
+        size 20 0.2 0.3
+      }
+    }
+  ]
+  name "arena_wall_north"
+  boundingObject Box {
+    size 20 0.2 0.3
+  }
+}
+DEF ARENA_WALL_SOUTH Solid {
+  translation 0 -8.35 0.15
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.25 0.3
+        roughness 1
+      }
+      geometry Box {
+        size 20 0.2 0.3
+      }
+    }
+  ]
+  name "arena_wall_south"
+  boundingObject Box {
+    size 20 0.2 0.3
+  }
+}
+DEF ARENA_WALL_EAST Solid {
+  translation 9.9 0 0.15
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.25 0.3
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 20 0.3
+      }
+    }
+  ]
+  name "arena_wall_east"
+  boundingObject Box {
+    size 0.2 20 0.3
+  }
+}
+DEF ARENA_WALL_WEST Solid {
+  translation -9.39 0 0.15
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.25 0.3
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 20 0.3
+      }
+    }
+  ]
+  name "arena_wall_west"
+  boundingObject Box {
+    size 0.2 20 0.3
+  }
+}
+DEF CUBE_1 Solid {
+  translation 3 3.78 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.15 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_1"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_2 Solid {
+  translation -3 3.67 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.3 0.8
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_2"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_3 Solid {
+  translation 3.79 -3.03 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.2
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_3 Solid {
+  translation 4.13 -1.86 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.2
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_3 Solid {
+  translation 4.39 -4.06 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.2
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_3 Solid {
+  translation 3.21 -0.67 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.2
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "solid(3)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_3 Solid {
+  translation 3.79 0.71 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.2
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "solid(4)"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CUBE_4 Solid {
+  translation -3.17 0.17 0.25
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.7 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.5 0.5 0.5
+      }
+    }
+  ]
+  name "cube_4"
+  boundingObject Box {
+    size 0.5 0.5 0.5
+  }
+}
+DEF CYLINDER_1 Solid {
+  translation 7.43 4.05 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_1"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_1 Solid {
+  translation 7.43 5.65 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_1(1)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_1 Solid {
+  translation 6.44 5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_1(4)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_1 Solid {
+  translation 6.02 3.72 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_1(5)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_1 Solid {
+  translation 8.48 3.23 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_1(2)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_1 Solid {
+  translation 8.81 5.05 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.7 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_1(3)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -8.22 0.87 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF CYLINDER_2 Solid {
+  translation -5.82 -2.15 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.2 0.8
+        roughness 1
+      }
+      geometry Cylinder {
+        height 0.6
+        radius 0.35
+      }
+    }
+  ]
+  name "cylinder_2(3)"
+  boundingObject Cylinder {
+    height 0.6
+    radius 0.35
+  }
+}
+DEF PILLAR_1 Solid {
+  translation 0 5 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_1"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_1 Solid {
+  translation -1.05 4.32 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_1(1)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_1 Solid {
+  translation 1.22 3.16 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_1(2)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_1 Solid {
+  translation 1.14 4.43 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_1(3)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_1 Solid {
+  translation -0.75 3.09 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_1(4)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_1 Solid {
+  translation 0 3.67 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_1(5)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_2 Solid {
+  translation 0 -5 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_2"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_2 Solid {
+  translation 0.71 -7.56 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_2(6)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_2 Solid {
+  translation 0.8 -4.31 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_2(1)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_2 Solid {
+  translation 0.79 -5.96 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_2(2)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_2 Solid {
+  translation 1.48 -6.85 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_2(3)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_2 Solid {
+  translation 1.53 -5 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_2(4)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF PILLAR_2 Solid {
+  translation 0 -6.77 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.5 0.5 0.5
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.3 1
+      }
+    }
+  ]
+  name "pillar_2(5)"
+  boundingObject Box {
+    size 0.3 0.3 1
+  }
+}
+DEF OBSTACLE_WALL_2 Solid {
+  translation -5 6 0.4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.4 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 2.5 0.2 0.8
+      }
+    }
+  ]
+  name "obstacle_wall_2"
+  boundingObject Box {
+    size 2.5 0.2 0.8
+  }
+}
+DEF PASSAGE_WALL_1 Solid {
+  translation 0 7.64 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.3 0.35
+        roughness 1
+      }
+      geometry Box {
+        size 4 0.2 0.6
+      }
+    }
+  ]
+  name "passage_wall_1"
+  boundingObject Box {
+    size 4 0.2 0.6
+  }
+}
+DEF PASSAGE_WALL_2 Solid {
+  translation 0 5.8 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.3 0.35
+        roughness 1
+      }
+      geometry Box {
+        size 4 0.2 0.6
+      }
+    }
+  ]
+  name "passage_wall_2"
+  boundingObject Box {
+    size 4 0.2 0.6
+  }
+}
+DEF MAZE_WALL_1 Solid {
+  translation 6 0 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 5 0.6
+      }
+    }
+  ]
+  name "maze_wall_1"
+  boundingObject Box {
+    size 0.2 5 0.6
+  }
+}
+DEF MAZE_WALL_2 Solid {
+  translation 9 0 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 5 0.6
+      }
+    }
+  ]
+  name "maze_wall_2"
+  boundingObject Box {
+    size 0.2 5 0.6
+  }
+}
+DEF MAZE_WALL_2 Solid {
+  translation 9 -3.36 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 5 0.6
+      }
+    }
+  ]
+  name "maze_wall_2(1)"
+  boundingObject Box {
+    size 0.2 5 0.6
+  }
+}
+DEF MAZE_WALL_3 Solid {
+  translation 7.5 2.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 3 0.2 0.6
+      }
+    }
+  ]
+  name "maze_wall_3"
+  boundingObject Box {
+    size 3 0.2 0.6
+  }
+}
+DEF MAZE_ENTRANCE_LEFT Solid {
+  translation 6.5 -2.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 1 0.2 0.6
+      }
+    }
+  ]
+  name "maze_entrance_left"
+  boundingObject Box {
+    size 1 0.2 0.6
+  }
+}
+DEF MAZE_ENTRANCE_RIGHT Solid {
+  translation 8.5 -2.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 1 0.2 0.6
+      }
+    }
+  ]
+  name "maze_entrance_right"
+  boundingObject Box {
+    size 1 0.2 0.6
+  }
+}
+DEF MAZE_ENTRANCE_RIGHT Solid {
+  translation 8.5 -5.33 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.35 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 1 0.2 0.6
+      }
+    }
+  ]
+  name "maze_entrance_right(1)"
+  boundingObject Box {
+    size 1 0.2 0.6
+  }
+}
+DEF MAZE_WALL_5 Solid {
+  translation 7 1.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 1.8 0.6
+      }
+    }
+  ]
+  name "maze_wall_5"
+  boundingObject Box {
+    size 0.2 1.8 0.6
+  }
+}
+DEF MAZE_WALL_6 Solid {
+  translation 8 -1.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 1.8 0.6
+      }
+    }
+  ]
+  name "maze_wall_6"
+  boundingObject Box {
+    size 0.2 1.8 0.6
+  }
+}
+DEF MAZE_WALL_6 Solid {
+  translation 8 -4.67 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 1.8 0.6
+      }
+    }
+  ]
+  name "maze_wall_6(2)"
+  boundingObject Box {
+    size 0.2 1.8 0.6
+  }
+}
+DEF MAZE_WALL_6 Solid {
+  translation 7.01 -1.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 1.8 0.6
+      }
+    }
+  ]
+  name "maze_wall_6(1)"
+  boundingObject Box {
+    size 0.2 1.8 0.6
+  }
+}
+DEF MAZE_WALL_7 Solid {
+  translation 8.5 0 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 1 0.2 0.6
+      }
+    }
+  ]
+  name "maze_wall_7"
+  boundingObject Box {
+    size 1 0.2 0.6
+  }
+}
+DEF MAZE_WALL_7 Solid {
+  translation 6.56 -4.32 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 1 0.2 0.6
+      }
+    }
+  ]
+  name "maze_wall_7(2)"
+  boundingObject Box {
+    size 1 0.2 0.6
+  }
+}
+DEF MAZE_WALL_7 Solid {
+  translation 6.92 -6.1 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 1 0.2 0.6
+      }
+    }
+  ]
+  name "maze_wall_7(3)"
+  boundingObject Box {
+    size 1 0.2 0.6
+  }
+}
+DEF MAZE_WALL_7 Solid {
+  translation 8.5 1.25 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.5 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 1 0.2 0.6
+      }
+    }
+  ]
+  name "maze_wall_7(1)"
+  boundingObject Box {
+    size 1 0.2 0.6
+  }
+}
+DEF CENTER_MAZE_NORTH_1 Solid {
+  translation -3.5 5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 3 0.2 0.6
+      }
+    }
+  ]
+  name "center_maze_north_1"
+  boundingObject Box {
+    size 3 0.2 0.6
+  }
+}
+DEF CENTER_MAZE_SOUTH_1 Solid {
+  translation -3.5 -5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 3 0.2 0.6
+      }
+    }
+  ]
+  name "center_maze_south_1"
+  boundingObject Box {
+    size 3 0.2 0.6
+  }
+}
+DEF CENTER_MAZE_SOUTH_1 Solid {
+  translation 4.04 -6.22 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 3 0.2 0.6
+      }
+    }
+  ]
+  name "center_maze_south_1(1)"
+  boundingObject Box {
+    size 3 0.2 0.6
+  }
+}
+DEF CENTER_MAZE_SOUTH_1 Solid {
+  translation -3.5 -6.65 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 3 0.2 0.6
+      }
+    }
+  ]
+  name "center_maze_south_1(2)"
+  boundingObject Box {
+    size 3 0.2 0.6
+  }
+}
+DEF CENTER_MAZE_SOUTH_2 Solid {
+  translation 3.97 -5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 3 0.2 0.6
+      }
+    }
+  ]
+  name "center_maze_south_2"
+  boundingObject Box {
+    size 3 0.2 0.6
+  }
+}
+DEF CENTER_MAZE_EAST Solid {
+  translation 4.77 0 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 10 0.6
+      }
+    }
+  ]
+  name "center_maze_east"
+  boundingObject Box {
+    size 0.2 10 0.6
+  }
+}
+DEF CENTER_MAZE_WEST Solid {
+  translation -5 0 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.3 0.35 0.4
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 10 0.6
+      }
+    }
+  ]
+  name "center_maze_west"
+  boundingObject Box {
+    size 0.2 10 0.6
+  }
+}
+DEF CENTER_MAZE_WALL_2 Solid {
+  translation 2 2.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.45 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 4 0.2 0.6
+      }
+    }
+  ]
+  name "center_maze_wall_2"
+  boundingObject Box {
+    size 4 0.2 0.6
+  }
+}
+DEF CENTER_MAZE_WALL_3 Solid {
+  translation -2.4 0 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.55 0.75
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 4 0.6
+      }
+    }
+  ]
+  name "center_maze_wall_3"
+  boundingObject Box {
+    size 0.2 4 0.6
+  }
+}
+DEF CENTER_MAZE_WALL_5 Solid {
+  translation 1.36 -0.23 0.32
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.45 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 3 0.6
+      }
+    }
+  ]
+  name "center_maze_wall_5(1)"
+  boundingObject Box {
+    size 0.2 3 0.6
+  }
+}
+DEF CENTER_MAZE_WALL_5 Solid {
+  translation 2.5 -3 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.45 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 3 0.6
+      }
+    }
+  ]
+  name "center_maze_wall_5(2)"
+  boundingObject Box {
+    size 0.2 3 0.6
+  }
+}
+DEF CENTER_MAZE_WALL_5 Solid {
+  translation 0.37 -0.24 0.36
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.45 0.1
+        roughness 1
+      }
+      geometry Box {
+        size 0.2 3 0.6
+      }
+    }
+  ]
+  name "center_maze_wall_5(3)"
+  boundingObject Box {
+    size 0.2 3 0.6
+  }
+}
+DEF CENTER_MAZE_WALL_6 Solid {
+  translation -2 -3.5 0.3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.55 0.75
+        roughness 1
+      }
+      geometry Box {
+        size 3 0.2 0.6
+      }
+    }
+  ]
+  name "center_maze_wall_"
+  boundingObject Box {
+    size 3 0.2 0.6
+  }
+}
+Robot {
+  translation 1.8722963651599016 -6.094167389519186 0.039860489669725156
+  rotation -1.1328835423412933e-08 6.180262336499417e-09 -0.9999999999999999 0.9989045968201438
+  children [
+    DEF BODY Shape {
+      appearance PBRAppearance {
+        baseColor 0.917647 0.145098 0.145098
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.1 0.05
+      }
+    }
+    DEF WHEEL1 HingeJoint {
+      jointParameters HingeJointParameters {
+        position 355633.3283973906
+        axis 0 1 0
+        anchor 0.05 0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel1"
+        }
+      ]
+      endPoint Solid {
+        translation 0.05 0.06 0
+        rotation -0.702521996722501 0.5032201226993805 -0.5032219711334655 4.366422347905738
+        children [
+          DEF WHEEL Shape {
+            appearance PBRAppearance {
+              baseColor 0.305882 0.898039 0.25098
+              roughness 1
+              metalness 0
+            }
+            geometry Cylinder {
+              height 0.02
+              radius 0.04
+              subdivision 24
+            }
+          }
+        ]
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+        linearVelocity -5.643101386272763e-19 -6.223722531976082e-16 -3.20824105626908e-10
+        angularVelocity 1.727679212418858e-15 -7.170681284743113e-15 1.3233960022666496e-14
+      }
+    }
+    DEF WHEEL2 HingeJoint {
+      jointParameters HingeJointParameters {
+        position 372835.6779712111
+        axis 0 1 0
+        anchor 0.05 -0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel2"
+        }
+      ]
+      endPoint Solid {
+        translation 0.05 -0.06 0
+        rotation -0.31829482533379266 0.6703301809925298 -0.6703326432572507 3.7579013219745603
+        children [
+          USE WHEEL
+        ]
+        name "solid(1)"
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+        linearVelocity -5.224169652058158e-16 -4.785989378608489e-15 -3.208243531060494e-10
+        angularVelocity 1.0632034210600655e-15 -4.412717457900341e-15 1.4622189618799984e-14
+      }
+    }
+    DEF WHEEL3 HingeJoint {
+      jointParameters HingeJointParameters {
+        position 355642.53848705033
+        axis 0 1 0
+        anchor -0.05 0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel3"
+        }
+      ]
+      endPoint Solid {
+        translation -0.05 0.06 0
+        rotation -0.5339113044094147 -0.5978863156603862 0.5978885118229708 -2.160781314356809
+        children [
+          USE WHEEL
+        ]
+        name "solid(2)"
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+        linearVelocity -1.2991477328352484e-15 2.830759866226821e-15 -3.2082433531390177e-10
+        angularVelocity 1.8420593763237495e-15 -5.163677801752563e-15 1.32343162856352e-14
+      }
+    }
+    DEF WHEEL4 HingeJoint {
+      jointParameters HingeJointParameters {
+        position 372837.5824908808
+        axis 0 1 0
+        anchor -0.05 -0.06 0
+      }
+      device [
+        RotationalMotor {
+          name "wheel4"
+        }
+      ]
+      endPoint Solid {
+        translation -0.05 -0.06 0
+        rotation -0.9700570313707297 0.1717398311519618 -0.17174046198873175 4.681989576411407
+        children [
+          USE WHEEL
+        ]
+        name "solid(3)"
+        boundingObject USE WHEEL
+        physics Physics {
+        }
+        linearVelocity 8.199035385746037e-16 2.2971880384533263e-15 -3.2082430007711315e-10
+        angularVelocity 2.4905611734621478e-15 -8.682573477749378e-15 1.3927640563425774e-14
+      }
+    }
+    DEF SERVO_HINGE HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 0 1
+        anchor 0.1 0 0
+      }
+      device [
+        RotationalMotor {
+          name "scan_servo"
+          minPosition -1.0472
+          maxPosition 1.0472
+        }
+      ]
+      endPoint Solid {
+        translation 0.1 0 0
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.12 0.12 0.12
+              roughness 1
+            }
+            geometry Box {
+              size 0.035 0.025 0.02
+            }
+          }
+          DistanceSensor {
+            name "ds_center"
+            lookupTable [
+              0 0 0
+              3.5 3.5 0
+            ]
+          }
+        ]
+        name "servo_solid"
+        boundingObject Box {
+          size 0.035 0.025 0.02
+        }
+      }
+    }
+    Gyro {
+    }
+    InertialUnit {
+      name "imu"
+    }
+  ]
+  boundingObject USE BODY
+  physics Physics {
+    density -1
+    mass 1
+  }
+  controller "spectre32_ai_controller"
+  supervisor TRUE
+}
+DEF GOAL_B Solid {
+  translation 8 8 0.005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0.9 0.2
+        roughness 1
+        metalness 0
+      }
+      geometry Cylinder {
+        height 0.01
+        radius 0.15
+        subdivision 24
+      }
+    }
+  ]
+  name "goal_b"
+}
