@@ -23,7 +23,6 @@ try:
         total_reward = 0.0
 
         while not done:
-            # deterministic=True মানে কোনো এলোমেলো চাল নয়, সেরা সিদ্ধান্ত নেবে
             action, _ = model.predict(obs, deterministic=True)
             obs, reward, terminated, truncated, info = env.step(action)
             total_reward += reward
