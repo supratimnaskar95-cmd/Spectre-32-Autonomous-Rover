@@ -3,7 +3,7 @@ import torch
 import torch.nn as nn
 from stable_baselines3 import PPO
 
-AI_DIR = r"D:\C_Arduino\Echo\Spectre-32-Simulation\AI_Training"
+AI_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(AI_DIR, "models", "spectre32_gps_nav_final.zip")
 OUT_PATH = os.path.join(AI_DIR, "ai_brain.ino")
 
@@ -31,7 +31,7 @@ with open(OUT_PATH, "w", encoding="utf-8") as f:
     for idx, (w, b, act) in enumerate(layers):
         f.write(f"// Layer {idx}: in={w.shape[1]}, out={w.shape[0]}, act={act}\n")
         f.write(format_array(f"W{idx}", w))
-        f.write(format_array(f"B{idx}", b))
+        f.write(format_array(f"AI_B{idx}", b))
         f.write("\n")
 
     in_dim = layers[0][0].shape[1]
@@ -41,7 +41,7 @@ int predictAIAction(float center_cm, float right_cm, float left_cm, float goal_d
   float norm_c = (center_cm <= 0.0f) ? 1.0f : fminf(center_cm, 200.0f) / 200.0f;
   float norm_r = (right_cm  <= 0.0f) ? 1.0f : fminf(right_cm,  200.0f) / 200.0f;
   float norm_l = (left_cm   <= 0.0f) ? 1.0f : fminf(left_cm,   200.0f) / 200.0f;
-  float norm_gd = fminf(fmaxf(goal_dist_m / 15.0f, 0.0f), 1.0f);
+  float norm_gd = fminf(fmaxf(goal_dist_m / 25.0f, 0.0f), 1.0f);
   float norm_ga = fminf(fmaxf(goal_angle_deg / 180.0f, -1.0f), 1.0f);
 
   float x[{in_dim}] = {{ norm_c, norm_r, norm_l, norm_gd, norm_ga }};
@@ -53,7 +53,7 @@ int predictAIAction(float center_cm, float right_cm, float left_cm, float goal_d
         cur_var = f"h{idx}"
         f.write(f"  float {cur_var}[{out_size}];\n")
         f.write(f"  for (int i = 0; i < {out_size}; i++) {{\n")
-        f.write(f"    float sum = B{idx}[i];\n")
+        f.write(f"    float sum = AI_B{idx}[i];\n")
         f.write(f"    for (int j = 0; j < {prev_size}; j++) sum += W{idx}[i * {prev_size} + j] * {prev_var}[j];\n")
         if act == "tanh":
             f.write(f"    {cur_var}[i] = tanhf(sum);\n")
