@@ -1,95 +1,79 @@
-import numpy as np
 import os
 import sys
+import torch
 
 from stable_baselines3 import PPO
 from stable_baselines3.common.monitor import Monitor
+from stable_baselines3.common.callbacks import CheckpointCallback
 
-PROJECT_DIR = r"D:\C_Arduino\Echo\Spectre-32-Simulation"
-AI_DIR = os.path.join(PROJECT_DIR, "AI_Training")
+# ==========================================
+# SPECTRE-32 GPS POINT-TO-POINT PPO TRAINING
+# ==========================================
+
+AI_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_DIR = os.path.dirname(AI_DIR)
 
 sys.path.insert(0, AI_DIR)
 
 from environment import Spectre32Env
 
-CHECKPOINT_PATH = os.path.join(
-    AI_DIR,
-    "models",
-    "spectre32_fresh_final.zip"
-)
+MODEL_DIR = os.path.join(AI_DIR, "models")
+CHECKPOINT_DIR = os.path.join(AI_DIR, "checkpoints")
+LOG_DIR = os.path.join(AI_DIR, "logs")
 
-env = Spectre32Env()
+for folder in [MODEL_DIR, CHECKPOINT_DIR, LOG_DIR]:
+    os.makedirs(folder, exist_ok=True)
 
+TOTAL_TIMESTEPS = 160000
 
-print("Loading fresh 100,000-step PPO model...")
+print("====================================")
+print(" SPECTRE-32 GPS NAV PPO TRAINING")
+print("====================================")
+print("PyTorch:", torch.__version__)
+print("CUDA available:", torch.cuda.is_available())
+print("Training target:", TOTAL_TIMESTEPS)
+
+env = Monitor(Spectre32Env())
 
 model = PPO.load(
-    CHECKPOINT_PATH,
+    os.path.join(MODEL_DIR, "spectre32_gps_nav_final.zip"),
     env=env,
-    device="cpu"
+    device="cpu",
+    tensorboard_log=LOG_DIR
 )
 
-print("Model loaded successfully!")
-print("Starting robot test...")
+checkpoint_callback = CheckpointCallback(
+    save_freq=20000,
+    save_path=CHECKPOINT_DIR,
+    name_prefix="spectre32_gps_nav"
+)
 
 try:
-        obs, info = env.reset()
-        prev_obs = obs.copy()
-        stuck_count = 0
-        uturn_count = 0
-        turn_count = 0
+    print("\nWaiting for Webots Bridge connection...")
+    print("Make sure Webots Training World is running.")
 
+    model.learn(
+        total_timesteps=TOTAL_TIMESTEPS,
+        callback=checkpoint_callback,
+        reset_num_timesteps=False,
+        progress_bar=False
+    )
 
+    model.save(
+        os.path.join(MODEL_DIR, "spectre32_gps_nav_final")
+    )
 
-        while True:
-
-            if stuck_count >= 3:
-                print("Stuck! Backing up and turning away...")
-                res = env.unwrapped.send_request({"command": "unstuck"})
-                obs = env.unwrapped.process_observation(res["observation"])
-                env.unwrapped.prev_obs = obs.copy()
-                turn_act = 3 if obs[2] >= obs[1] else 4
-                obs, _, _, _, _ = env.step(turn_act)
-                prev_obs = obs.copy()
-                stuck_count = 0
-                continue
-        
-            else:
-               action, _ = model.predict(obs, deterministic=True)
-
-            if action == 5:
-                    uturn_count += 1
-                    if uturn_count >= 2:
-                        print("Loop detected! Taking 90-deg turn...")
-                        action = 3 if obs[2] >= obs[1] else 4
-                        uturn_count = 0
-            else:
-                    uturn_count = 0
-            if action != 0:
-                turn_count += 1
-                if turn_count >= 4:
-                   print("Turn loop detected! Breaking out with U-TURN...")
-                   action = 5
-                   turn_count = 0
-            else:
-                turn_count = 0
-
-
-            obs, reward, terminated, truncated, info = env.step(action)
-
-            if np.allclose(obs, prev_obs, atol=0.01) and obs[0] < 0.98:
-
-                stuck_count += 1
-            else:
-               stuck_count = 0
-            prev_obs = obs.copy()
-
-            
-
+    print("\nTraining completed successfully!")
+    print("Final timesteps:", model.num_timesteps)
 
 except KeyboardInterrupt:
-    print("Robot test stopped.")
+    print("\nTraining interrupted.")
+
+    model.save(
+        os.path.join(MODEL_DIR, "spectre32_gps_nav_interrupted")
+    )
 
 finally:
     env.close()
 
+print("Training program finished.")
