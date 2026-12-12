@@ -58,3 +58,10 @@ Before deploying to the physical rover, the navigation policy was trained and te
 - **Next Upgrade:** Migrating this modular Arduino codebase to **ESP-IDF with FreeRTOS** tasks for tighter real-time scheduling across sensors and motor control.
 
 **About Me:** Supratim Naskar — 3rd-year B.Tech ECE student (MAKAUT) passionate about Embedded Systems, Firmware Development, IoT, and Autonomous Robotics.
+
+
+## License
+
+This project is licensed under the MIT License. 
+
+
